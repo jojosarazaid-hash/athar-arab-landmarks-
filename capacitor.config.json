@@ -1,0 +1,26 @@
+{
+  "appId": "org.afaq.arabjourney",
+  "appName": "مسار الآثار",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#F8FAFC",
+  "zoomEnabled": false,
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "launchAutoHide": true,
+      "backgroundColor": "#1E3A5F",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "overlaysWebView": false,
+      "style": "DARK",
+      "backgroundColor": "#1E3A5F"
+    }
+  }
+}

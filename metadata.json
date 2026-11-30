@@ -1,0 +1,8 @@
+{
+  "name": "Remix مسار الآثار — جولة في معالم الوطن العربي",
+  "description": "تطبيق تفاعلي باللغة العربية للتجول بين أبرز الآثار والمعالم المعمارية في الوطن العربي، مع معلومات أثرية وبنائية واختبارات تفاعلية لفتح المحطات التالية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

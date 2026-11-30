@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">مسار الآثار</string>
+    <string name="title_activity_main">مسار الآثار</string>
+    <string name="package_name">org.afaq.arabjourney</string>
+    <string name="custom_url_scheme">org.afaq.arabjourney</string>
+</resources>
